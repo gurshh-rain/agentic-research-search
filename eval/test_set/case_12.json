@@ -1,0 +1,25 @@
+{
+  "id": "case_12",
+  "topic": "Global temperature record",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "NASA",
+      "text": "2023 was the hottest year on record."
+    },
+    {
+      "id": "s1",
+      "title": "NOAA",
+      "text": "2023 was the warmest year since records began."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "2023 was the hottest year on record.",
+        "2023 was the warmest year since records began."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

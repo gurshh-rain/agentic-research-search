@@ -1,0 +1,25 @@
+{
+  "id": "case_11",
+  "topic": "Tokyo 2020 Olympics cost",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "BBC",
+      "text": "The Tokyo Olympics cost more than $15 billion."
+    },
+    {
+      "id": "s1",
+      "title": "NHK",
+      "text": "The Tokyo Games cost $3.2 billion more than planned."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "The Tokyo Olympics cost more than $15 billion.",
+        "The Tokyo Games cost $3.2 billion more than planned."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

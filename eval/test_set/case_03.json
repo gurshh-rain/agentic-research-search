@@ -1,0 +1,27 @@
+{
+  "id": "case_03",
+  "topic": "Falcon 9 landing success",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "SpaceNews",
+      "text": "SpaceX has landed every Falcon 9 booster since 2021."
+    },
+    {
+      "id": "s1",
+      "title": "Ars Technica",
+      "text": "SpaceX has failed to recover several Falcon 9 boosters since 2021."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "SpaceX has landed every Falcon 9 booster since 2021.",
+        "SpaceX has failed to recover several Falcon 9 boosters since 2021."
+      ]
+    ],
+    "contradicting_clusters": [
+      0
+    ]
+  }
+}

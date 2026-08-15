@@ -1,0 +1,25 @@
+{
+  "id": "case_13",
+  "topic": "Google layoffs 2023",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "CNBC",
+      "text": "Google laid off 12,000 employees in January 2023."
+    },
+    {
+      "id": "s1",
+      "title": "The Verge",
+      "text": "Google laid off 6 percent of its workforce, around 12,000 workers."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "Google laid off 12,000 employees in January 2023.",
+        "Google laid off 6 percent of its workforce, around 12,000 workers."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

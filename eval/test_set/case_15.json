@@ -1,0 +1,25 @@
+{
+  "id": "case_15",
+  "topic": "Moon landing crew size",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "NASA",
+      "text": "Apollo 11 landed two astronauts on the lunar surface."
+    },
+    {
+      "id": "s1",
+      "title": "Space.com",
+      "text": "Three astronauts flew on Apollo 11, and two walked on the Moon."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "Apollo 11 landed two astronauts on the lunar surface.",
+        "Three astronauts flew on Apollo 11, and two walked on the Moon."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

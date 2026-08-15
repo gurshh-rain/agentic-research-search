@@ -1,0 +1,27 @@
+{
+  "id": "case_14",
+  "topic": "Saudi Aramco IPO valuation",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "WSJ",
+      "text": "Saudi Aramco was valued at $1.7 trillion in its IPO."
+    },
+    {
+      "id": "s1",
+      "title": "FT",
+      "text": "Saudi Aramco's IPO valued the company at $1.88 trillion."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "Saudi Aramco was valued at $1.7 trillion in its IPO.",
+        "Saudi Aramco's IPO valued the company at $1.88 trillion."
+      ]
+    ],
+    "contradicting_clusters": [
+      0
+    ]
+  }
+}

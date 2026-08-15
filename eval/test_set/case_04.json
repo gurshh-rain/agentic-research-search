@@ -1,0 +1,25 @@
+{
+  "id": "case_04",
+  "topic": "US inflation in 2023",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "WSJ",
+      "text": "US inflation finished 2023 at 3.4 percent."
+    },
+    {
+      "id": "s1",
+      "title": "FT",
+      "text": "Annual inflation in the United States was 3.4 percent in December 2023."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "US inflation finished 2023 at 3.4 percent.",
+        "Annual inflation in the United States was 3.4 percent in December 2023."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

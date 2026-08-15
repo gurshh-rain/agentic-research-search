@@ -1,0 +1,27 @@
+{
+  "id": "case_07",
+  "topic": "Federal interest rates",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "CNBC",
+      "text": "The Fed cut rates by 25 basis points in July 2024."
+    },
+    {
+      "id": "s1",
+      "title": "Bloomberg",
+      "text": "The Federal Reserve raised rates by 25 basis points in July 2024."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "The Fed cut rates by 25 basis points in July 2024.",
+        "The Federal Reserve raised rates by 25 basis points in July 2024."
+      ]
+    ],
+    "contradicting_clusters": [
+      0
+    ]
+  }
+}

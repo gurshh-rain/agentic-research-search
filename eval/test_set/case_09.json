@@ -1,0 +1,25 @@
+{
+  "id": "case_09",
+  "topic": "COVID-19 vaccine efficacy",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "Lancet",
+      "text": "The vaccine was 95 percent effective in the phase 3 trial."
+    },
+    {
+      "id": "s1",
+      "title": "Stat News",
+      "text": "The vaccine showed 94 percent efficacy in the phase 3 trial."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "The vaccine was 95 percent effective in the phase 3 trial.",
+        "The vaccine showed 94 percent efficacy in the phase 3 trial."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

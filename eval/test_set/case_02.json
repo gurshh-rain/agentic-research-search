@@ -1,0 +1,25 @@
+{
+  "id": "case_02",
+  "topic": "Tesla Model 3 price cut",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "Electrek",
+      "text": "Tesla cut the Model 3 price by 10 percent this quarter."
+    },
+    {
+      "id": "s1",
+      "title": "InsideEVs",
+      "text": "The Tesla Model 3 is now 10 percent cheaper for buyers."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "Tesla cut the Model 3 price by 10 percent this quarter.",
+        "The Tesla Model 3 is now 10 percent cheaper for buyers."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

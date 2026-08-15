@@ -1,0 +1,27 @@
+{
+  "id": "case_05",
+  "topic": "OpenAI GPT-5 announcement",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "TechCrunch",
+      "text": "OpenAI announced GPT-5 will launch in June 2025."
+    },
+    {
+      "id": "s1",
+      "title": "The Verge",
+      "text": "OpenAI has not announced a GPT-5 release date."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "OpenAI announced GPT-5 will launch in June 2025.",
+        "OpenAI has not announced a GPT-5 release date."
+      ]
+    ],
+    "contradicting_clusters": [
+      0
+    ]
+  }
+}

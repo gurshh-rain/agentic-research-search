@@ -1,0 +1,25 @@
+{
+  "id": "case_08",
+  "topic": "Apple Vision Pro sales",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "Bloomberg",
+      "text": "Apple sold fewer than half a million Vision Pro headsets in 2024."
+    },
+    {
+      "id": "s1",
+      "title": "MacRumors",
+      "text": "Apple sold 400,000 Vision Pro units in 2024."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "Apple sold fewer than half a million Vision Pro headsets in 2024.",
+        "Apple sold 400,000 Vision Pro units in 2024."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "case_10",
+  "topic": "NVIDIA market cap",
+  "sources": [
+    {
+      "id": "s0",
+      "title": "Reuters",
+      "text": "NVIDIA became the largest company in the world by market cap in June 2024."
+    },
+    {
+      "id": "s1",
+      "title": "CNBC",
+      "text": "NVIDIA was briefly the world's most valuable public company in June 2024."
+    }
+  ],
+  "ground_truth": {
+    "clusters": [
+      [
+        "NVIDIA became the largest company in the world by market cap in June 2024.",
+        "NVIDIA was briefly the world's most valuable public company in June 2024."
+      ]
+    ],
+    "contradicting_clusters": []
+  }
+}
